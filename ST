@@ -1,0 +1,249 @@
+
+<!-- NAVIGATION -->
+<ul class="nav-links" id="navLinks">
+  <li><a href="#home">Beranda</a></li>
+  <li><a href="#about">Tentang Kami</a></li>
+  <li><a href="#fleet">Armada</a></li>
+  <li><a href="#services">Layanan</a></li>
+  <li><a href="#contact">Kontak</a></li>
+</ul>
+
+<!-- HERO -->
+<div class="eyebrow">MITRA PERJALANAN ANDA</div>
+
+<h1>
+  Jelajahi Sulawesi.<br>
+  Nikmati Perjalanan <span>Nyaman.</span>
+</h1>
+
+<p>
+  Mitra transportasi terpercaya untuk setiap perjalanan.
+  Mulai dari wisata keluarga hingga perjalanan perusahaan,
+  kami siap mengantarkan Anda ke berbagai tujuan.
+</p>
+
+<div class="hero-buttons">
+  <a href="https://wa.me/6285100029841" class="btn btn-gold">
+    Pesan Sekarang ↗
+  </a>
+  <a href="#fleet" class="btn btn-outline">
+    Lihat Armada
+  </a>
+</div>
+
+<!-- QUICK INFO -->
+<div class="info-item">
+  <h3>Sejak 1985</h3>
+  <p>Pengalaman di Bidang Transportasi</p>
+</div>
+
+<div class="info-item">
+  <h3>Beragam Armada</h3>
+  <p>Big Bus, Medium Bus & Hiace</p>
+</div>
+
+<div class="info-item">
+  <h3>Seluruh Sulawesi</h3>
+  <p>Layanan Perjalanan dan Transportasi</p>
+</div>
+
+<!-- ABOUT -->
+<div class="section-label">TENTANG SULAWESI TRANS</div>
+
+<h2 class="section-title">
+  Menghubungkan Perjalanan, Mengantarkan Kenyamanan.
+</h2>
+
+<p>
+  Sulawesi Trans merupakan penyedia layanan transportasi
+  yang beroperasi di bawah UD Rumbia Jaya, sebuah usaha
+  yang telah berdiri sejak tahun 1985.
+</p>
+
+<p>
+  Kami menyediakan berbagai solusi transportasi untuk
+  kebutuhan perjalanan wisata, perusahaan, sekolah,
+  liburan keluarga, hingga perjalanan rombongan
+  ke berbagai daerah di Sulawesi.
+</p>
+
+<p>
+  Dengan pilihan armada yang beragam, kami berkomitmen
+  memberikan pengalaman perjalanan yang nyaman,
+  praktis, dan berkesan.
+</p>
+
+<div class="about-highlight">
+  Setiap perjalanan memiliki cerita. Percayakan perjalanan Anda bersama kami.
+</div>
+
+<!-- ARMADA -->
+<div class="section-label">PILIHAN ARMADA</div>
+
+<h2 class="section-title">
+  Temukan Armada yang Sesuai dengan Kebutuhan Perjalanan Anda.
+</h2>
+
+<p class="section-desc">
+  Beragam pilihan kendaraan untuk memenuhi kebutuhan
+  perjalanan pribadi maupun rombongan.
+</p>
+
+<!-- BIG BUS -->
+<h3>Big Bus</h3>
+<div class="capacity">Hingga 59 Penumpang</div>
+<p>
+  Cocok untuk perjalanan rombongan besar, kegiatan perusahaan,
+  wisata sekolah, dan perjalanan wisata.
+</p>
+<a class="fleet-link" href="https://wa.me/6285100029841">
+  Tanya Armada Ini ↗
+</a>
+
+<!-- MEDIUM BUS -->
+<h3>Medium Bus</h3>
+<div class="capacity">27–35 Penumpang</div>
+<p>
+  Pilihan praktis untuk rombongan berukuran sedang,
+  kegiatan acara, dan perjalanan bersama.
+</p>
+<a class="fleet-link" href="https://wa.me/6285100029841">
+  Tanya Armada Ini ↗
+</a>
+
+<!-- HIACE -->
+<h3>Toyota Hiace</h3>
+<div class="capacity">9–14 Penumpang</div>
+<p>
+  Pilihan tepat untuk liburan keluarga, perjalanan pribadi,
+  antar jemput bandara, dan rombongan kecil.
+</p>
+<a class="fleet-link" href="https://wa.me/6285100029841">
+  Tanya Armada Ini ↗
+</a>
+
+<!-- LAYANAN -->
+<div class="section-label">LAYANAN KAMI</div>
+
+<h2 class="section-title">
+  Solusi Transportasi untuk Berbagai Kebutuhan.
+</h2>
+
+<p class="section-desc">
+  Layanan transportasi fleksibel yang disesuaikan
+  dengan kebutuhan pribadi maupun bisnis Anda.
+</p>
+
+<div class="service-grid">
+
+  <div class="service-card">
+    <div class="service-icon">✈</div>
+    <h3>Wisata & Perjalanan</h3>
+    <p>
+      Jelajahi berbagai destinasi di Sulawesi
+      dengan transportasi yang nyaman.
+    </p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">▣</div>
+    <h3>Transportasi Perusahaan</h3>
+    <p>
+      Layanan transportasi untuk kegiatan kantor,
+      perjalanan bisnis, dan aktivitas karyawan.
+    </p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">⌂</div>
+    <h3>Perjalanan Keluarga & Rombongan</h3>
+    <p>
+      Nikmati perjalanan liburan keluarga,
+      komunitas, dan rombongan bersama.
+    </p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">✎</div>
+    <h3>Wisata Sekolah</h3>
+    <p>
+      Transportasi untuk kegiatan study tour,
+      kunjungan edukasi, dan wisata sekolah.
+    </p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">♧</div>
+    <h3>Transportasi Acara</h3>
+    <p>
+      Mendukung kebutuhan transportasi untuk
+      acara, gathering, dan berbagai kegiatan.
+    </p>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">↗</div>
+    <h3>Transportasi Khusus</h3>
+    <p>
+      Konsultasikan kebutuhan perjalanan Anda
+  untuk mendapatkan pilihan transportasi yang sesuai.
+    </p>
+  </div>
+
+</div>
+
+<!-- KEUNGGULAN -->
+<div class="section-label">MENGAPA MEMILIH KAMI?</div>
+
+<h2 class="section-title">
+  Lebih dari Sekadar Transportasi, Kami Mengutamakan Kenyamanan Perjalanan.
+</h2>
+
+<p class="section-desc">
+  Kami memahami bahwa setiap perjalanan memiliki arti.
+  Karena itu, kami berfokus menyediakan solusi transportasi
+  yang sesuai untuk berbagai kebutuhan.
+</p>
+
+<!-- CONTACT -->
+<div class="section-label">HUBUNGI KAMI</div>
+
+<h2>Siap Merencanakan Perjalanan Berikutnya?</h2>
+
+<p>
+  Ceritakan tujuan perjalanan Anda.
+  Hubungi tim kami untuk konsultasi dan informasi
+  mengenai kebutuhan transportasi Anda.
+</p>
+
+<p><strong>WhatsApp: 085-1000-29841</strong></p>
+
+<a class="btn btn-gold"
+   href="https://wa.me/6285100029841">
+  Hubungi Kami via WhatsApp ↗
+</a>
+
+<!-- FOOTER -->
+<div class="footer-brand">
+  <h2>SULAWESI<span>TRANS.</span></h2>
+  <p>
+    Mitra perjalanan terpercaya Anda.
+    Menghubungkan masyarakat dan berbagai destinasi
+    di seluruh Sulawesi.
+  </p>
+</div>
+
+<div class="footer-col">
+  <h4>Navigasi</h4>
+  <a href="#home">Beranda</a>
+  <a href="#about">Tentang Kami</a>
+  <a href="#fleet">Armada</a>
+  <a href="#services">Layanan</a>
+</div>
+
+<div class="footer-col">
+  <h4>Hubungi Kami</h4>
+  <a href="https://wa.me/6285100029841">WhatsApp</a>
+  <a href="https://www.instagram.com/sulawesitrans/">Instagram</a>
+  <a href="#contact">Kontak</a>
+</div>
